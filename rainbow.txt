@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 yellow is second line
+=======
+this is the thired line
+>>>>>>> feature
 red is the first colour of the rainbw
 
